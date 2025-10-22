@@ -1,0 +1,17 @@
+# Supabase Configuration for CuraFlow Hospital Management System
+# This file contains your Supabase project credentials
+
+# Supabase Project URL
+NEXT_PUBLIC_SUPABASE_URL=https://albpuocchqgsgemcxdfl.supabase.co
+
+# Supabase Anon Key (for client-side operations)
+NEXT_PUBLIC_SUPABASE_ANON_KEY=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6ImFsYnB1b2NjaHFnc2dlbWN4ZGZsIiwicm9sZSI6ImFub24iLCJpYXQiOjE3NTg4NzA4MDQsImV4cCI6MjA3NDQ0NjgwNH0.30j2U_aRKvDExeiRlxbJDm5Iyb2VMmnwGPXaDn5_zXE
+
+# Supabase Service Role Key (for server-side operations)
+SUPABASE_SERVICE_ROLE_KEY=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6ImFsYnB1b2NjaHFnc2dlbWN4ZGZsIiwicm9sZSI6InNlcnZpY2Vfcm9sZSIsImlhdCI6MTc1ODg3MDgwNCwiZXhwIjoyMDc0NDQ2ODA0fQ.uSLGh14IgFYdGYBl2u-E6sW9fq-4y92TPhfLiJfPUZA
+
+# Application Configuration
+NEXT_PUBLIC_APP_URL=http://localhost:9002
+
+# Optional: Database URL for direct connections (if needed)
+# DATABASE_URL=postgresql://postgres:[password]@db.albpuocchqgsgemcxdfl.supabase.co:5432/postgres
